@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> positive and negative </h1>
+
+
+
+
+    <input type="text" id="num">
+    <button onclick="cheker()">CHECK</button>
+      <div id="result">
+
+      </div>
+
+
+      <script>
+        function cheker(){
+
+
+let n =document.getElementById("num").value;
+
+
+let num=Number(n);
+
+
+        
+if(isNaN(num)){
+    document.getElementById("result").innerHTML = "maharbani karky shi number dy"
+
+}
+else{
+     if(num > 0){
+        document.getElementById("result").innerHTML ="number positive hai  ";
+     }
+
+
+
+     
+     else if(num < 0 ){
+        document.getElementById("result").innerHTML ="number negative hai"
+     }
+else{
+  document.getElementById("result").innerHTML ="number zero hai"
+}
+
+    }
+
+    
+     
+
+        }
+
+
+
+      </script>
+</body>
+</html>

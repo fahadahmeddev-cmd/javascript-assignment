@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+<body>
+    <h1>Odd / Even by fahad "Checker"</h1>
+    <label for="number">Enter the Number</label>
+    <input type="number" id="num">
+    <br><br>
+    <button onclick="checker()">Check</button>
+    <p>Result :</p>
+    <div id="result"></div>
+    <script>
+
+        function checker(){
+            let k = document.getElementById("num").value;
+            let num = Number(k);
+
+            if(isNaN(num)){
+                document.getElementById("result").innerHTML = "Mehirbani karke sahi number dakhil karain.";
+            }
+            else{
+                if(num % 2 === 0){
+                    document.getElementById("result").innerHTML = "Number is Even";
+                }
+                else{
+                    document.getElementById("result").innerHTML = "Number is Odd";
+                }
+            }
+
+
+
+        }
+    </script>
+
+</body>
+</html>

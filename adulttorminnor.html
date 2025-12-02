@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Adult or Minor Checker</h2>
+
+<p>Apni umar likhein:</p>
+<input id="age" type="number">
+<br><br>
+
+   <button onclick="checkAge()">Check</button>
+<h3>Result:</h3>
+
+
+
+
+<div id="result"></div>
+
+
+
+    <script>
+
+function checkAge() {
+
+let a = document.getElementById("age").value;
+
+let age = Number(a);
+
+if (isNaN(age  )) {
+document.getElementById("result").innerHTML = "Sahih umar daakhil karein.";
+} 
+
+
+
+else {
+
+if (age >= 18) {
+document.getElementById("result").innerHTML = "Aap Adult hain.";
+} else {
+    if(age)
+document.getElementById("result").innerHTML = "Aap Minor hain.";
+}
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Greatest of Two Numbers</h1>
+<p>Pehla number :</p>
+<input id="n1" type="number">
+<p>Doosra number   :</p>
+<input id="n2" type="number">
+<br><br>
+<button onclick="findGreater()">Check</button>
+<h3>Result:</h3>
+<div id="result"></div>
+<script>
+function findGreater() {
+
+
+let a = Number(document.getElementById("n1").value);
+let b = Number(document.getElementById("n2").value);
+
+if (isNaN(a) || isNaN(b)) {
+document.getElementById("result").innerHTML = "Sahih numbers daakhil karein.";
+return;
+}
+
+if (a > b) {
+document.getElementById("result").innerHTML = "Pehla number bara hai.";
+} else if (b > a) {
+document.getElementById("result").innerHTML = "Doosra number bara hai.";
+} else {
+document.getElementById("result").innerHTML = "Dono numbers barabar hain.";
+}
+}
+</script>
+</body>
+</html>
